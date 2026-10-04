@@ -1,0 +1,11 @@
+[project]
+name = "cv"
+version = "0.1.0"
+description = "CV of Lars van Asseldonk"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.6.2",
+]

@@ -1,0 +1,6 @@
+# Build output
+*.pdf
+_site/
+
+# Python / uv
+.venv/

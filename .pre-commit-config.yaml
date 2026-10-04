@@ -1,0 +1,23 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+
+  # Formats .typ files (like ruff format / black, but for Typst)
+  - repo: https://github.com/typstyle-rs/pre-commit-typstyle
+    rev: v0.15.1
+    hooks:
+      - id: typstyle
+
+  # Fails the commit if the CV doesn't compile
+  - repo: local
+    hooks:
+      - id: typst-compile
+        name: typst compile
+        entry: typst compile src/cv.typ cv.pdf
+        language: system
+        files: \.typ$
+        pass_filenames: false
