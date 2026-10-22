@@ -35,18 +35,30 @@
   doc
 }
 
-// Entry: organisation + location, then role + dates, then optional bullets
-#let entry(org: "", location: "", role: "", dates: "", body) = {
-  v(0.2em)
+// Entry: organisation + location, then one or more roles + dates, then optional bullets
+#let entry(org: "", location: "", role: "", dates: "", subroles: (), body) = {
+  v(0.4em)
   grid(
-    columns: (1em, 1fr, auto),
-    align: (left, left, right),
-    row-gutter: 0.5em,
-    [•], strong(org), location,
-    [], text(size: 10pt, emph(role)), text(size: 10pt, emph(dates)),
+    columns: (1fr, auto),
+    align: (left, right),
+    strong(org), location,
   )
-  pad(left: 1.6em, {
-    set list(marker: [◦])
-    body
-  })
+  let roles = if subroles.len() > 0 {
+    subroles
+  } else {
+    ((role: role, dates: dates, details: none),)
+  }
+  for subrole in roles {
+    grid(
+      columns: (1fr, auto),
+      align: (left, right),
+      text(size: 10pt, emph(subrole.role)),
+      text(size: 10pt, emph(subrole.dates)),
+    )
+    let details = subrole.at("details", default: none)
+    if details != none {
+      details
+    }
+  }
+  pad(left: 1.6em, body)
 }

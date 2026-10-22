@@ -4,3 +4,4 @@ _site/
 
 # Python / uv
 .venv/
+.DS_Store
