@@ -31,9 +31,9 @@
   doc
 }
 
-// Entry: organisation + location, then role + dates, then optional bullets
-#let entry(org: "", location: "", role: "", dates: "", body) = {
-  v(0.2em)
+// Entry: organisation + location, then one or more roles + dates, then optional bullets
+#let entry(org: "", location: "", role: "", dates: "", subroles: (), body) = {
+  v(0.4em)
   grid(
     columns: (1fr, auto),
     align: (left, right),
