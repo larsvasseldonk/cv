@@ -77,9 +77,10 @@
 
 = Programming Skills
 
-- *Languages:* Python, SQL, Markdown, Quarto, Typst, PySpark
+- *Languages:* Python, SQL, Markdown, Quarto, Typst, PySpark, Snowpark, Terraform, DAB
+- *Platforms:* Databricks, Snowflake, Azure portal, Azure Boards
 - *ML & Data:* scikit-learn, pandas, PyTorch
-- *Tools:* Git, uv, Docker, ruff, pre-commit
+- *Tools:* Git, uv, Docker, ruff, pre-commit, prek, Trivy
 
 = Certificates
 
