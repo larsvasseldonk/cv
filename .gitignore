@@ -1,5 +1,5 @@
 # Build output
-*.pdf
+# *.pdf
 _site/
 
 # Python / uv
