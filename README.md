@@ -7,7 +7,7 @@ Published at <https://larsvanasseldonk.me/cv>.
 | --- | --- |
 | `cv.typ` | Content |
 | `template.typ` | Layout and styling |
-| `pyproject.toml`, `uv.lock` | Dev tools (pre-commit), managed with uv |
+| `pyproject.toml`, `uv.lock` | Dev tools (prek), managed with uv |
 
 ## Usage
 
@@ -23,13 +23,15 @@ For live preview in VS Code, install the Tinymist extension.
 
 ## Pre-commit hooks
 
-Formats `.typ` files with [typstyle](https://github.com/typstyle-rs/typstyle) and
-checks that the CV compiles. pre-commit is managed with [uv](https://docs.astral.sh/uv/):
+Runs prek's built-in whitespace and YAML checks, formats `.typ` files with
+[typstyle](https://github.com/typstyle-rs/typstyle), and checks that the CV
+compiles. [prek](https://prek.j178.dev/) is managed with
+[uv](https://docs.astral.sh/uv/):
 
 ```bash
-uv sync                        # installs pre-commit into .venv
-uv run pre-commit install      # enable the git hook
-uv run pre-commit run --all-files
+uv sync                   # installs prek into .venv
+uv run prek install       # enable the git hook (also replaces an existing pre-commit hook)
+uv run prek run --all-files
 ```
 
 Every push to `main` publishes the new PDF. Tag a commit when you send your CV
