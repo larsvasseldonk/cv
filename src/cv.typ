@@ -1,12 +1,16 @@
-#import "template.typ": cv, entry, employer, position
+#import "template.typ": cv, employer, entry, position
 
 #show: cv.with(
   name: "Lars van Asseldonk",
   contact: (
-    link("mailto:lars.van.asseldonk@hotmail.com")[lars.van.asseldonk\@hotmail.com],
+    link(
+      "mailto:lars.van.asseldonk@hotmail.com",
+    )[lars.van.asseldonk\@hotmail.com],
     [+31 6 8200 2217],
     link("https://github.com/larsvasseldonk")[github.com/larsvasseldonk],
-    link("https://www.linkedin.com/in/larsvasseldonk")[linkedin.com/in/larsvasseldonk],
+    link(
+      "https://www.linkedin.com/in/larsvasseldonk",
+    )[linkedin.com/in/larsvasseldonk],
   ),
 )
 
@@ -18,7 +22,10 @@
 = Experience
 
 #employer(org: "NS (Nederlandse Spoorwegen)", location: "Utrecht, NL")[
-  #position(role: "Technical Team Lead, Analytics & AI", dates: "Jul 2026 – Present")[
+  #position(
+    role: "Technical Team Lead, Analytics & AI",
+    dates: "Jul 2026 – Present",
+  )[
     - Set shared engineering standards (e.g., ruff, uv, prek, Trivy) with the tech leads of 7 Analytics & AI teams, recorded in an Architecture Decision Record, creating paved paths that speed up new products.
     - Represent data science requirements to the platform team to shape a robust analytics and AI platform.
     - Coach 7 Junior Data Talents weekly (since Sep 2026) turning my conversational-analytics POC into an MVP.
@@ -32,12 +39,18 @@
     - Built a conversational-analytics POC (PydanticAI agent, DuckDB, Streamlit) that lets staff question messy incident logbooks directly, enabling self-service analysis and cutting waits on the data team.
   ]
 
-  #position(role: "Junior Data Scientist, OV-fiets (IT traineeship)", dates: "Sep 2022 – Sep 2023")[
+  #position(
+    role: "Junior Data Scientist, OV-fiets (IT traineeship)",
+    dates: "Sep 2022 – Sep 2023",
+  )[
     - Built a short-term forecasting model of OV-fiets availability at Dutch stations, shown to travellers in the NS app when planning a trip.
     - Built 10–30 year demand forecasts that guided fleet purchases, new locations and new service concepts.
   ]
 
-  #position(role: "Automation Developer (IT traineeship)", dates: "Sep 2021 – Sep 2022")[
+  #position(
+    role: "Automation Developer (IT traineeship)",
+    dates: "Sep 2021 – Sep 2022",
+  )[
     - Selected for NS's two-year rotational IT traineeship, including a personal leadership programme.
   ]
 ]

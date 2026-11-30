@@ -1,24 +1,27 @@
 default_stages: [pre-commit, pre-push]
 repos:
-  - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v6.0.0
+  - repo: builtin
     hooks:
       - id: trailing-whitespace
       - id: end-of-file-fixer
       - id: check-yaml
 
-  # Formats .typ files (like ruff format / black, but for Typst)
   - repo: https://github.com/typstyle-rs/pre-commit-typstyle
     rev: v0.15.1
     hooks:
       - id: typstyle
 
-  # Fails the commit if the CV doesn't compile
+  - repo: https://github.com/astral-sh/uv-pre-commit
+    rev: 0.13.10
+    hooks:
+      - id: uv-lock
+
+  # Fail the commit if the CV doesn't compile
   - repo: local
     hooks:
       - id: typst-compile
         name: typst compile
-        entry: typst compile src/cv.typ cv.pdf
+        entry: typst compile src/cv.typ cv-check.pdf
         language: system
         files: \.typ$
         pass_filenames: false
