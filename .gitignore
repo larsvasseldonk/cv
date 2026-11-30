@@ -1,5 +1,6 @@
 # Build output
-# *.pdf
+*.pdf
+cv-check.pdf
 _site/
 
 # Python / uv

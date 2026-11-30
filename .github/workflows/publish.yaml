@@ -1,4 +1,4 @@
-# Builds the CV and publishes it to GitHub Pages at larsvanasseldonk.me/cv/
+# Builds the CV and publishes it to GitHub Pages at larsvanasseldonk.com/cv/
 name: Publish CV
 
 on:
@@ -23,9 +23,9 @@ jobs:
       - uses: typst-community/setup-typst@v4
       - name: Build
         run: |
-          mkdir _site
-          typst compile src/cv.typ _site/Lars_van_Asseldonk_CV.pdf
-          echo '<meta http-equiv="refresh" content="0; url=Lars_van_Asseldonk_CV.pdf">' > _site/index.html
+          mkdir -p _site/cv
+          typst compile src/cv.typ _site/cv/Lars_van_Asseldonk_CV.pdf
+          echo '<meta http-equiv="refresh" content="0; url=Lars_van_Asseldonk_CV.pdf">' > _site/cv/index.html
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

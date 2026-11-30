@@ -1,7 +1,7 @@
 # CV
 
 My CV as code, written in [Typst](https://typst.app/docs/).
-Published at <https://larsvanasseldonk.me/cv>.
+Published at <https://larsvanasseldonk.com/cv>.
 
 | File | Purpose |
 | --- | --- |
@@ -34,5 +34,8 @@ uv run prek install       # enable the git hook (also replaces an existing pre-c
 uv run prek run --all-files
 ```
 
+GitHub Actions runs all hooks on pull requests and pushes to `main`.
+
 Every push to `main` publishes the new PDF. Tag a commit when you send your CV
 to someone (`git tag 2026-10-acme`), so you can always find that exact version.
+The custom domain must point to [GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
