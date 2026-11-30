@@ -11,6 +11,11 @@ repos:
     hooks:
       - id: typstyle
 
+  - repo: https://github.com/astral-sh/uv-pre-commit
+    rev: 0.13.10
+    hooks:
+      - id: uv-lock
+
   # Fail the commit if the CV doesn't compile
   - repo: local
     hooks:

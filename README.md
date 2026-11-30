@@ -23,9 +23,9 @@ For live preview in VS Code, install the Tinymist extension.
 
 ## Pre-commit hooks
 
-Runs prek's built-in whitespace and YAML checks, formats `.typ` files with
-[typstyle](https://github.com/typstyle-rs/typstyle), and checks that the CV
-compiles. [prek](https://prek.j178.dev/) is managed with
+Runs prek's built-in whitespace and YAML checks, keeps `uv.lock` in sync,
+formats `.typ` files with [typstyle](https://github.com/typstyle-rs/typstyle),
+and checks that the CV compiles. [prek](https://prek.j178.dev/) is managed with
 [uv](https://docs.astral.sh/uv/):
 
 ```bash
